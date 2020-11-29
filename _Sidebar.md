@@ -1,3 +1,3 @@
 Test 
 
-* [test1][google.com]
+* [test1](google.com)
