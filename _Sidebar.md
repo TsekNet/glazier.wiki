@@ -1,10 +1,10 @@
 [Home](Home.md)
-[Setup](doc/setup/README.md)
+[Setup](setup.md)
 
-* [About](doc/setup/about.md)
-* [Config Handlers](doc/setup/config_handlers.md)
-* [Config Layout](doc/setup/config_layout.md)
-* [New Actions](doc/setup/new_actions.md)
+* [About](about.md)
+* [Config Handlers](config_handlers.md)
+* [Config Layout](config_layout.md)
+* [New Actions](new_actions.md)
 
 [YAML](doc/yaml/README.md)
 
