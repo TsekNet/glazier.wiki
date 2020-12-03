@@ -19,7 +19,7 @@ The completed task list is retained on disk for the duration of the imaging
 process, and should survive expected interruptions like planned shutdowns or
 reboots.
 
-![preprocessing diagram](preprocessor.png)
+![preprocessing diagram](/doc/setup/preprocessor.png)
 
 ### Task List
 
