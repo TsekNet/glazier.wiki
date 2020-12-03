@@ -1,4 +1,4 @@
-[Home](Home)
+[Start here](index)
 [Setup](setup)
 
 * [About](about)
