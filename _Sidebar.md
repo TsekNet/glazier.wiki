@@ -1,12 +1,12 @@
-[Home](Home.md)
-[Setup](setup.md)
+[Home](Home)
+[Setup](setup)
 
-* [About](about.md)
-* [Config Handlers](config_handlers.md)
-* [Config Layout](config_layout.md)
-* [New Actions](new_actions.md)
+* [About](about)
+* [Config Handlers](config_handlers)
+* [Config Layout](config_layout)
+* [New Actions](new_actions)
 
-[YAML](doc/yaml/README.md)
+[YAML](yaml)
 
-* [Chooser UI](doc/yaml/chooser_ui.md)
-* [Tips](doc/yaml/tips.md)
+* [Chooser UI](chooser_ui)
+* [Tips](tips)
